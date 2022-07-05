@@ -2,7 +2,7 @@ Welcome to the firstgitrepo wiki!
 
 이것도 역시 **마크다운 문법**을 따른다
 
-ex)
+
 #1월 작업 내역
 - 회원가입 기능 추가
 - 사진 저장 기능 추가
